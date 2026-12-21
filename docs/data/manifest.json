@@ -36,35 +36,35 @@
   },
   "2026": {
    "mode": "school",
-   "rows": 2141243,
+   "rows": 2146581,
    "failedSchools": 0,
    "failedSchoolCodes": [],
    "fallbackChunks": 0,
-   "schools": 12088,
-   "schoolsWithSchedule": 11948,
-   "coverage": 0.9884,
-   "episodes": 46804,
+   "schools": 12044,
+   "schoolsWithSchedule": 11952,
+   "coverage": 0.9924,
+   "episodes": 46848,
    "reviewEpisodes": 1701,
    "byLevel": {
     "E": {
-     "schools": 6335,
-     "withSchedule": 6266,
+     "schools": 6324,
+     "withSchedule": 6267,
      "withExam": 6
     },
     "M": {
-     "schools": 3332,
-     "withSchedule": 3290,
-     "withExam": 2624
+     "schools": 3318,
+     "withSchedule": 3293,
+     "withExam": 2626
     },
     "H": {
-     "schools": 2421,
+     "schools": 2402,
      "withSchedule": 2392,
-     "withExam": 2088
+     "withExam": 2089
     }
    },
    "notInSchoolInfo": 0,
    "status": "ok",
-   "collectedAt": "2026-12-14T19:11:02+09:00",
+   "collectedAt": "2026-12-21T10:06:10+09:00",
    "probe": null
   },
   "2027": {
@@ -73,31 +73,31 @@
    "failedSchools": 0,
    "failedSchoolCodes": [],
    "fallbackChunks": 0,
-   "schools": 12088,
+   "schools": 12044,
    "schoolsWithSchedule": 0,
    "coverage": 0.0,
    "episodes": 0,
    "reviewEpisodes": 0,
    "byLevel": {
     "E": {
-     "schools": 6335,
+     "schools": 6324,
      "withSchedule": 0,
      "withExam": 0
     },
     "M": {
-     "schools": 3332,
+     "schools": 3318,
      "withSchedule": 0,
      "withExam": 0
     },
     "H": {
-     "schools": 2421,
+     "schools": 2402,
      "withSchedule": 0,
      "withExam": 0
     }
    },
    "notInSchoolInfo": 0,
    "status": "insufficient",
-   "collectedAt": "2026-12-14T19:11:11+09:00",
+   "collectedAt": "2026-12-21T10:06:19+09:00",
    "probe": {
     "sampled": 60,
     "withData": 0
@@ -106,6 +106,57 @@
   }
  },
  "runs": [
+  {
+   "startedAt": "2026-12-21T09:17:00+09:00",
+   "years": [
+    2026,
+    2027
+   ],
+   "offices": [
+    "B10",
+    "C10",
+    "D10",
+    "E10",
+    "F10",
+    "G10",
+    "H10",
+    "I10",
+    "J10",
+    "K10",
+    "M10",
+    "N10",
+    "P10",
+    "Q10",
+    "R10",
+    "S10",
+    "T10"
+   ],
+   "status": "success",
+   "yearResults": {
+    "2026": {
+     "status": "ok",
+     "rows": 2146581,
+     "schools": 12044,
+     "coverage": 0.9924,
+     "failedSchools": 0,
+     "mode": "school",
+     "message": null
+    },
+    "2027": {
+     "status": "insufficient",
+     "rows": 0,
+     "schools": 12044,
+     "coverage": 0.0,
+     "failedSchools": 0,
+     "mode": "school",
+     "message": "표본 학교 조회 결과 아직 등록된 일정이 없어 전체 조회를 건너뛰었습니다"
+    }
+   },
+   "finishedAt": "2026-12-21T10:06:19+09:00",
+   "seconds": 2959,
+   "calls": 12161,
+   "retries": 1
+  },
   {
    "startedAt": "2026-12-14T18:25:16+09:00",
    "years": [
@@ -470,7 +521,7 @@
   }
  ],
  "source": "NEIS",
- "generatedAt": "2026-12-14T19:11:11+09:00",
+ "generatedAt": "2026-12-21T10:06:19+09:00",
  "currentAy": 2026,
  "thresholds": {
   "MIN_N": 5,
@@ -480,7 +531,7 @@
   "GAP_SPLIT": 14
  },
  "lastRun": {
-  "startedAt": "2026-12-14T18:25:16+09:00",
+  "startedAt": "2026-12-21T09:17:00+09:00",
   "years": [
    2026,
    2027
@@ -508,9 +559,9 @@
   "yearResults": {
    "2026": {
     "status": "ok",
-    "rows": 2141243,
-    "schools": 12088,
-    "coverage": 0.9884,
+    "rows": 2146581,
+    "schools": 12044,
+    "coverage": 0.9924,
     "failedSchools": 0,
     "mode": "school",
     "message": null
@@ -518,17 +569,17 @@
    "2027": {
     "status": "insufficient",
     "rows": 0,
-    "schools": 12088,
+    "schools": 12044,
     "coverage": 0.0,
     "failedSchools": 0,
     "mode": "school",
     "message": "표본 학교 조회 결과 아직 등록된 일정이 없어 전체 조회를 건너뛰었습니다"
    }
   },
-  "finishedAt": "2026-12-14T19:11:11+09:00",
-  "seconds": 2755,
-  "calls": 12216,
-  "retries": 0
+  "finishedAt": "2026-12-21T10:06:19+09:00",
+  "seconds": 2959,
+  "calls": 12161,
+  "retries": 1
  },
  "years": [
   2025,
